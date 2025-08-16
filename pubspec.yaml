@@ -1,0 +1,70 @@
+name: fsh
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.7.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  uuid: ^4.3.3
+  hive: ^2.0.4
+  hive_flutter: ^1.1.0
+ 
+
+
+  firebase_core: ^3.15.1
+  firebase_auth: ^5.6.2
+  firebase_storage: ^12.4.9
+  cloud_firestore: ^5.6.11
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  file_picker: ^10.2.1
+  url_launcher: ^6.3.2
+  intl: ^0.20.2
+  timezone: ^0.10.0
+  syncfusion_flutter_calendar: ^30.2.4
+  syncfusion_flutter_pdf: ^30.1.38
+  syncfusion_flutter_pdfviewer: ^30.1.38
+  flutter_local_notifications: ^19.3.0
+  http: ^1.1.0
+  flutter_riverpod: ^2.0.6
+  percent_indicator: ^4.2.5
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+  path_provider: ^2.1.5
+  image_picker: ^1.1.2
+  dio: ^5.8.0+1
+  open_filex: ^4.7.0
+  shared_preferences: ^2.5.3
+  
+  
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.6
+  isar_generator: ^3.1.0+1
+  hive_generator: ^2.0.1
+  flutter_launcher_icons: ^0.12.0
+
+
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/fsh_logo.png"
+  min_sdk_android: 21 
+ 
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/fsh_logo.png
+    - assets/images/microsoft_logo.png
